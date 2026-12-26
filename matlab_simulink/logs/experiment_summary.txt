@@ -1,0 +1,14 @@
+=== HYBRID MATLAB + ROS 2 EXPERIMENT LOG SUMMARY ===
+Model                  : hybrid_amr_ros_model
+Track Length / Lanes   : 10.0 m / 2 lanes (laneWidth = 0.40 m)
+Ultrasonic X-Reset     : 0
+Stop Time              : 10.20 s (Real Car Bag FinalTask2V4-3: 10.37 s)
+Final True Pose        : X = 10.584 m, Y = -0.222 m, Yaw = -1.21 deg
+Final MCL Pose         : X = 10.127 m, Y = -0.200 m, Yaw = +0.18 deg
+Lateral Envelope       : Min Y = -0.222 m, Max Y = +0.201 m
+Max Steering Angle     : 9.19 deg (Mechanical Lock: 15.0 deg)
+At Obs 1 (4.0m Right)  : Car Y = +0.130 m (Safe Left Lane)
+At Obs 2 (8.0m Left)   : Car Y = -0.123 m (Safe Right Lane)
+Outer Tape Crossed     : 0
+Pure Odometry Accuracy : RMSE_x = 39.59 cm (Max 65.74 cm) | RMSE_y = 25.63 cm (Max 60.36 cm)
+Markov MCL Accuracy    : RMSE_x = 27.42 cm (Max 45.74 cm) | RMSE_y = 0.56 cm (Max 2.16 cm)

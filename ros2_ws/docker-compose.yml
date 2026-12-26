@@ -1,0 +1,16 @@
+services:
+  amr_ros2:
+    build: .
+    container_name: amr_ros2
+    network_mode: host
+    ipc: host
+    privileged: true
+    environment:
+      - ROS_DOMAIN_ID=7
+    volumes:
+      - ./src:/ros2_ws/src
+      - /dev:/dev
+      - /run/udev:/run/udev:ro
+    stdin_open: true
+    tty: true
+    command: bash

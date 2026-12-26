@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+colcon_*/
+
+# ROS 2 bag recordings (large binary files)
+*.db3
+*.mcap
+amr_bags/
+bags/
+
+# MATLAB / Simulink caches & backups
+slprj/
+*.slxc
+*.asv
+*.autosave
+
+# Secrets / local environment
+panel_key.txt
+*.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~

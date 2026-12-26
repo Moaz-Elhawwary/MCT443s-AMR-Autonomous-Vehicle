@@ -1,0 +1,44 @@
+lane_detector:
+  ros__parameters:
+    image_topic: /camera/image_raw
+    frame_id: base_link
+
+    src_px: [193.6, 308.4, 474.9, 313.9, 581.4, 389.0, 58.9, 376.0]
+    floor_xy: [1.08, 0.20, 1.08, -0.20, 0.70, -0.20, 0.70, 0.20]
+
+    bev_x_min: 0.70
+    bev_x_max: 1.30
+    bev_y_half: 0.40
+    bev_res: 0.0025
+
+    threshold_mode: blackhat
+    blackhat_width: 0.06
+    blackhat_thresh: 25
+    highlight_clip: 15.0
+    dark_thresh: 80
+    adaptive_block: 41
+    adaptive_c: 15
+
+    tape_width: 0.019
+    n_windows: 10
+    window_half_width: 0.05
+    min_window_pixels: 15
+    min_line_pixels: 120
+    min_peak_frac: 0.25
+    pair_tolerance: 0.20
+    poly_order: 1
+
+    lane_width: 0.40
+    lookahead: 0.90
+    smoothing: 0.5
+    heading_smoothing: 0.7
+    max_lost_frames: 5
+
+    n_lanes: 2
+    start_lane: 0
+
+    debug_image: true
+    offset_bias_m: 0.0
+    heading_bias_deg: 0.0
+    debug_every_n: 6
+    jpeg_quality: 60
